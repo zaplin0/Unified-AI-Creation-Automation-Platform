@@ -39,7 +39,7 @@ Mirada.ai is a comprehensive AI-powered platform that provides multiple AI servi
 
 ![Security Architecture](images/Security%20Architecture.png)
 
-Our multi-layered security architecture ensures comprehensive protection of user data and system integrity across all platform components.
+Its multi-layered security architecture ensures comprehensive protection of user data and system integrity across all platform components.
 
 ## Performance Optimization
 
@@ -59,7 +59,7 @@ Our multi-layered security architecture ensures comprehensive protection of user
 
 ![Monitoring and Analytics Dashboard](images/Monitoring%20and%20Analytics.png)
 
-Our comprehensive monitoring and analytics system provides real-time insights into platform performance, user behavior, and AI model effectiveness.
+Its comprehensive monitoring and analytics system provides real-time insights into platform performance, user behavior, and AI model effectiveness.
 
 ### Key Features
 - **Real-time Performance Monitoring**: Track system health and response times
